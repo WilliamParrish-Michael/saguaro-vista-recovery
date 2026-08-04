@@ -204,11 +204,14 @@
     </div>
 
     <div class="widget-shell">
-      <!-- OFR Solutions applicant portal — live embed (Training Video Demo tenant). -->
-      <div id="hrconnect-applicant-portal"
-           data-tenant="trainingvideodemo"
-           data-link-id="a219e5d6-c408-4d6a-8fbb-c3b69d310bda"></div>
-      <script src="https://api.ofrsolutions.com/widget/v1/portal.js" async></script>
+      <!-- OFR Solutions applicant portal — live embed (Training Video Demo tenant).
+           Iframe embed: the applicant portal is hosted by OFR and rendered inline. -->
+      <iframe
+        src="https://api.ofrsolutions.com/widget/v1/portal.html?tenant=trainingvideodemo&link=a219e5d6-c408-4d6a-8fbb-c3b69d310bda"
+        title="Saguaro Vista Recovery — apply for a job"
+        loading="lazy"
+        style="width:100%;min-height:640px;border:0;display:block;border-radius:12px;background:#fff"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
     </div>
   </div>
 </section>
