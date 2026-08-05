@@ -79,6 +79,18 @@
   .career-perks{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
   .perk{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:.86rem;color:var(--muted)}
 
+  /* staff login portal */
+  #staff .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .login-card{background:var(--card);border-radius:20px;padding:32px;box-shadow:0 34px 64px -34px rgba(0,0,0,.55);max-width:430px;width:100%}
+  .login-card .lock{width:52px;height:52px;border-radius:14px;background:#e8f0ec;color:var(--teal);display:grid;place-items:center;font-size:1.35rem;margin-bottom:16px}
+  .login-card h3{font-size:1.42rem;color:var(--ink);margin-bottom:6px}
+  .login-card .sub{color:var(--muted);font-size:.95rem;margin-bottom:22px}
+  .login-card .btn{width:100%;text-align:center}
+  .login-card .portal-features{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .login-card .portal-features span{background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.83rem;color:var(--muted)}
+  .login-card .powered{margin-top:18px;font-size:.77rem;color:var(--muted);text-align:center}
+  @media(max-width:820px){#staff .wrap{grid-template-columns:1fr}}
+
   /* footer */
   footer{background:#1b2725;color:#c7d2ce;padding:56px 0 30px;font-size:.92rem}
   .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:34px}
@@ -107,7 +119,7 @@
       <a href="#careers">Careers</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-ghost" href="https://ofrsolutions.com/login" target="_blank" rel="noopener">Staff Login</a>
+      <a class="btn btn-ghost" href="#staff">Staff Login</a>
       <a class="btn btn-primary" href="#careers">Join Our Team</a>
     </div>
   </div>
@@ -212,6 +224,27 @@
         loading="lazy"
         style="width:100%;min-height:640px;border:0;display:block;border-radius:12px;background:#fff"
         sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="staff" class="band">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#e79a76">Team Portal</p>
+      <h2 style="color:#fff;font-size:clamp(1.9rem,3.6vw,2.6rem);margin:12px 0 18px">Already on the team? Sign in here.</h2>
+      <p style="color:#cfe0da;font-size:1.06rem;margin-bottom:16px">Current Saguaro Vista staff manage everything in one secure place — schedules, tasks, training, and time. Your dashboard is a click away, right from our own site.</p>
+      <p style="color:#cfe0da;font-size:1.06rem">New to the team and setting up your account? Check your welcome email for your first-time sign-in link.</p>
+    </div>
+    <div class="login-card">
+      <div class="lock" aria-hidden="true">🔒</div>
+      <h3>Staff Login</h3>
+      <p class="sub">Secure sign-in for Saguaro Vista team members.</p>
+      <a class="btn btn-primary" href="https://ofrsolutions.com/login" target="_blank" rel="noopener">Sign in to your dashboard →</a>
+      <div class="portal-features">
+        <span>📅 Schedule</span><span>✅ Tasks</span><span>🎓 Training</span><span>⏱️ Time Clock</span>
+      </div>
+      <p class="powered">Powered by OFR Solutions · secure &amp; access-controlled</p>
     </div>
   </div>
 </section>
